@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-28T23:30:42Z",
+  "projects": [
+    {
+      "name": "KI-Agentur",
+      "steps": [
+        {
+          "id": "a1",
+          "text": "Webseite bauen",
+          "done": false
+        },
+        {
+          "id": "a2",
+          "text": "KI-Telefon",
+          "done": false
+        },
+        {
+          "id": "a3",
+          "text": "Erster Kunde",
+          "done": false
+        }
+      ]
+    },
+    {
+      "name": "SHABULIZED",
+      "steps": [
+        {
+          "id": "s1",
+          "text": "Entwurf fertig",
+          "done": false
+        },
+        {
+          "id": "s2",
+          "text": "3D-Szenen",
+          "done": false
+        },
+        {
+          "id": "s3",
+          "text": "Online stellen",
+          "done": false
+        }
+      ]
+    }
+  ]
+}
