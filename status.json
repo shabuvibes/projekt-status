@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:34:24Z",
+  "updated": "2026-12-29T21:55:37Z",
   "projects": [
     {
       "name": "KI-Agentur",
@@ -37,6 +37,11 @@
         {
           "id": "s4",
           "text": "DJ-Player mit Beatmatching getestet",
+          "done": true
+        },
+        {
+          "id": "s5",
+          "text": "Kapitelübergänge und Galerie lokal geprüft",
           "done": true
         },
         {
