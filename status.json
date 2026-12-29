@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:55:37Z",
+  "updated": "2026-12-29T22:24:31Z",
   "projects": [
     {
       "name": "KI-Agentur",
@@ -41,7 +41,7 @@
         },
         {
           "id": "s5",
-          "text": "Kapitelübergänge und Galerie lokal geprüft",
+          "text": "Matter Hintergrund und beide Galerien lokal geprüft",
           "done": true
         },
         {
